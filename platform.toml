@@ -1,0 +1,13 @@
+[project]
+name = "examples"
+type = "automation"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "dotflow-io/examples"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
